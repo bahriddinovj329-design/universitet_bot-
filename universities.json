@@ -1,0 +1,314 @@
+ [
+  {
+    "name": "Avvalgi 1-universitet",
+    "country": "Boshqa",
+    "rank": "Top 10",
+    "info": "Avvalgi 10 talikdagi 1-universitet ma'lumoti."
+  },
+  {
+    "name": "Universitet #2",
+    "country": "Boshqa",
+    "rank": "Top 10",
+    "info": "Avvalgi ro'yxatdagi 2-universitet ma'lumoti."
+  },
+  {
+    "name": "The University of Hong Kong",
+    "country": "Gonkong",
+    "rank": 11,
+    "info": "QS 2026 reytingida 11-o'rin (Gonkong)."
+  },
+  {
+    "name": "Nanyang Technological University, Singapore (NTU Singapore)",
+    "country": "Singapur",
+    "rank": 12,
+    "info": "QS 2026 reytingida 12-o'rin (Singapur)."
+  },
+  {
+    "name": "University of Chicago",
+    "country": "AQSh",
+    "rank": 13,
+    "info": "QS 2026 reytingida 13-o'rin (AQSh)."
+  },
+  {
+    "name": "Peking University",
+    "country": "Xitoy",
+    "rank": 14,
+    "info": "QS 2026 reytingida 14-o'rin (Xitoy)."
+  },
+  {
+    "name": "University of Pennsylvania",
+    "country": "AQSh",
+    "rank": 15,
+    "info": "QS 2026 reytingida 15-o'rin (AQSh)."
+  },
+  {
+    "name": "Cornell University",
+    "country": "AQSh",
+    "rank": 16,
+    "info": "QS 2026 reytingida 16-o'rin (AQSh)."
+  },
+  {
+    "name": "University of California, Berkeley (UCB)",
+    "country": "AQSh",
+    "rank": 17,
+    "info": "QS 2026 reytingida 17-o'rin (AQSh)."
+  },
+  {
+    "name": "Tsinghua University",
+    "country": "Xitoy",
+    "rank": 17,
+    "info": "QS 2026 reytingida 17-o'rin (Xitoy)."
+  },
+  {
+    "name": "The University of Melbourne",
+    "country": "Avstraliya",
+    "rank": 19,
+    "info": "QS 2026 reytingida 19-o'rin (Avstraliya)."
+  },
+  {
+    "name": "The University of New South Wales",
+    "country": "Avstraliya",
+    "rank": 20,
+    "info": "QS 2026 reytingida 20-o'rin (Avstraliya)."
+  },
+  {
+    "name": "Yale University",
+    "country": "AQSh",
+    "rank": 21,
+    "info": "QS 2026 reytingida 21-o'rin (AQSh)."
+  },
+  {
+    "name": "École Polytechnique Fédérale de Lausanne",
+    "country": "Shveytsariya",
+    "rank": 22,
+    "info": "QS 2026 reytingida 22-o'rin (Shveytsariya)."
+  },
+  {
+    "name": "Technical University of Munich",
+    "country": "Germaniya",
+    "rank": 22,
+    "info": "QS 2026 reytingida 22-o'rin (Germaniya)."
+  },
+  {
+    "name": "Johns Hopkins University",
+    "country": "AQSh",
+    "rank": 24,
+    "info": "QS 2026 reytingida 24-o'rin (AQSh)."
+  },
+  {
+    "name": "Princeton University",
+    "country": "AQSh",
+    "rank": 25,
+    "info": "QS 2026 reytingida 25-o'rin (AQSh)."
+  },
+  {
+    "name": "The University of Sydney",
+    "country": "Avstraliya",
+    "rank": 25,
+    "info": "QS 2026 reytingida 25-o'rin (Avstraliya)."
+  },
+  {
+    "name": "McGill University",
+    "country": "Kanada",
+    "rank": 27,
+    "info": "QS 2026 reytingida 27-o'rin (Kanada)."
+  },
+  {
+    "name": "PSL University",
+    "country": "Fransiya",
+    "rank": 28,
+    "info": "QS 2026 reytingida 28-o'rin (Fransiya)."
+  },
+  {
+    "name": "University of Toronto",
+    "country": "Kanada",
+    "rank": 29,
+    "info": "QS 2026 reytingida 29-o'rin (Kanada)."
+  },
+  {
+    "name": "Fudan University",
+    "country": "Xitoy",
+    "rank": 30,
+    "info": "QS 2026 reytingida 30-o'rin (Xitoy)."
+  },
+  {
+    "name": "King's College London (KCL)",
+    "country": "Buyuk Britaniya",
+    "rank": 31,
+    "info": "QS 2026 reytingida 31-o'rin (Buyuk Britaniya)."
+  },
+  {
+    "name": "Australian National University",
+    "country": "Avstraliya",
+    "rank": 32,
+    "info": "QS 2026 reytingida 32-o'rin (Avstraliya)."
+  },
+  {
+    "name": "The Chinese University of Hong Kong",
+    "country": "Gonkong",
+    "rank": 32,
+    "info": "QS 2026 reytingida 32-o'rin (Gonkong)."
+  },
+  {
+    "name": "University of Edinburgh",
+    "country": "Buyuk Britaniya",
+    "rank": 34,
+    "info": "QS 2026 reytingida 34-o'rin (Buyuk Britaniya)."
+  },
+  {
+    "name": "The University of Manchester",
+    "country": "Buyuk Britaniya",
+    "rank": 35,
+    "info": "QS 2026 reytingida 35-o'rin (Buyuk Britaniya)."
+  },
+  {
+    "name": "Monash University",
+    "country": "Avstraliya",
+    "rank": 36,
+    "info": "QS 2026 reytingidaUkajon, [12/27/2026 10:55 AM]"
+  },
+  {
+    "name": "The University of Tokyo",
+    "country": "Yaponiya",
+    "rank": 36,
+    "info": "QS 2026 reytingida 36-o'rin (Yaponiya)."
+  },
+  {
+    "name": "Columbia University",
+    "country": "AQSh",
+    "rank": 38,
+    "info": "QS 2026 reytingida 38-o'rin (AQSh)."
+  },
+  {
+    "name": "Seoul National University",
+    "country": "Janubiy Koreya",
+    "rank": 38,
+    "info": "QS 2026 reytingida 38-o'rin (Janubiy Koreya)."
+  },
+  {
+    "name": "University of British Columbia",
+    "country": "Kanada",
+    "rank": 40,
+    "info": "QS 2026 reytingida 40-o'rin (Kanada)."
+  },
+  {
+    "name": "Institut Polytechnique de Paris",
+    "country": "Fransiya",
+    "rank": 41,
+    "info": "QS 2026 reytingida 41-o'rin (Fransiya)."
+  },
+  {
+    "name": "Northwestern University",
+    "country": "AQSh",
+    "rank": 42,
+    "info": "QS 2026 reytingida 42-o'rin (AQSh)."
+  },
+  {
+    "name": "The University of Queensland",
+    "country": "Avstraliya",
+    "rank": 42,
+    "info": "QS 2026 reytingida 42-o'rin (Avstraliya)."
+  },
+  {
+    "name": "The Hong Kong University of Science and Technology",
+    "country": "Gonkong",
+    "rank": 44,
+    "info": "QS 2026 reytingida 44-o'rin (Gonkong)."
+  },
+  {
+    "name": "University of Michigan-Ann Arbor",
+    "country": "AQSh",
+    "rank": 45,
+    "info": "QS 2026 reytingida 45-o'rin (AQSh)."
+  },
+  {
+    "name": "University of California, Los Angeles (UCLA)",
+    "country": "AQSh",
+    "rank": 46,
+    "info": "QS 2026 reytingida 46-o'rin (AQSh)."
+  },
+  {
+    "name": "Shanghai Jiao Tong University",
+    "country": "Xitoy",
+    "rank": 47,
+    "info": "QS 2026 reytingida 47-o'rin (Xitoy)."
+  },
+  {
+    "name": "Delft University of Technology",
+    "country": "Niderlandiya",
+    "rank": 47,
+    "info": "QS 2026 reytingida 47-o'rin (Niderlandiya)."
+  },
+  {
+    "name": "Zhejiang University",
+    "country": "Xitoy",
+    "rank": 49,
+    "info": "QS 2026 reytingida 49-o'rin (Xitoy)."
+  },
+  {
+    "name": "Yonsei University",
+    "country": "Janubiy Koreya",
+    "rank": 50,
+    "info": "QS 2026 reytingida 50-o'rin (Janubiy Koreya)."
+  },
+  {
+    "name": "University of Bristol",
+    "country": "Buyuk Britaniya",
+    "rank": 51,
+    "info": "QS 2026 reytingida 51-o'rin (Buyuk Britaniya)."
+  },
+  {
+    "name": "Carnegie Mellon University",
+    "country": "AQSh",
+    "rank": 52,
+    "info": "QS 2026 reytingida 52-o'rin (AQSh)."
+  },
+  {
+    "name": "The University of Amsterdam",
+    "country": "Niderlandiya",
+    "rank": 53,
+    "info": "QS 2026 reytingida 53-o'rin (Niderlandiya)."
+  },
+  {
+    "name": "The Hong Kong Polytechnic University",
+    "country": "Gonkong",
+    "rank": 54,
+    "info": "QS 2026 reytingida 54-o'rin (Gonkong)."
+  },
+  {
+    "name": "New York University (NYU)",
+    "country": "AQSh",
+    "rank": 55,
+    "info": "QS 2026 reytingida 55-o'rin (AQSh)."
+  },
+  {
+    "name": "London School of Economics and Political Science (LSE)",
+    "country": "Buyuk Britaniya",
+    "rank": 56,
+    "info": "QS 2026 reytingida 56-o'rin (Buyuk Britaniya)."
+  },
+  {
+    "name": "Kyoto University",
+    "country": "Yaponiya",
+    "rank": 57,
+    "info": "QS 2026 reytingida 57-o'rin (Yaponiya)."
+  },
+  {
+    "name": "Ludwig-Maximilians-Universität München",
+    "country": "Germaniya",
+    "rank": 58,
+    "info": "QS 2026 reytingida 58-o'rin (Germaniya)."
+  },
+  {
+    "name": "Universiti Malaya (UM)",
+    "country": "Malayziya",
+    "rank": 58,
+    "info": "QS 2026 reytingida 58-o'rin (Malayziya)."
+  },
+  {
+    "name": "KU Leuven",
+    "country": "Belgiya",
+    "rank": 60,
+    "info": "QS 2026 reytingida 60-o'rin (Belgiya)."
+  }
+]
